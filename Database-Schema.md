@@ -1,3 +1,3 @@
 # **Database Schema**
 
-![](https://dbdiagram.io/d/64625b26dca9fb07c41e011b)
+![](https://res.cloudinary.com/dtzv3fsas/image/upload/v1684170369/SpotifyClone/Untitled_ud6yih.png)
